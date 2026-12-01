@@ -1,0 +1,16 @@
+header {
+    background-color: blue;
+    color: white;
+    text-align: center;
+}
+
+footer {
+    background-color: blue;
+    color: white;
+    text-align: center;
+}
+
+main {
+    text-align: center;
+    padding: 20px;
+}
